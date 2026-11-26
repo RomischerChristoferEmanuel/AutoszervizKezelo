@@ -41,7 +41,6 @@ namespace AutoszervizKezelo
             int teljossz = ossz+AlkatreszAr;
             return teljossz;
 
-
         }
         
         public override string ToString()
